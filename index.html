@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- FontAwesome for search icon -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Smart Notes App</h1>
+
+    <!-- Search bar with icon -->
+    <div class="search-container">
+      <i class="fas fa-search"></i>
+      <input type="text" id="search" placeholder="Search notes..." />
+    </div>
+
+    <form id="note-form">
+      <input type="text" id="title" placeholder="Note Title" required />
+      <textarea id="content" placeholder="Write your note..." required></textarea>
+      <button type="submit">Add Note</button>
+    </form>
+
+    
+    <div id="notes-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
